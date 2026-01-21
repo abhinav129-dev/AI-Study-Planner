@@ -4,6 +4,11 @@ An AI-powered personalized study planner that helps students plan, track, and re
 
 ---
 
+🔗 **Live Demo:** https://ai-study-planner1-tau.vercel.app/
+
+---
+
+
 ## 🚀 Features
 
 - 🔐 Secure authentication using Supabase (Google OAuth)
