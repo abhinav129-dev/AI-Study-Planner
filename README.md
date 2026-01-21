@@ -1,36 +1,51 @@
-This is a [Next.js](https://nextjs.org) project bootstrapped with [`create-next-app`](https://nextjs.org/docs/app/api-reference/cli/create-next-app).
+# AI Study Planner 🎓🤖
 
-## Getting Started
+An AI-powered personalized study planner that helps students plan, track, and reflect on their learning using intelligent chat, history tracking, and secure authentication.
 
-First, run the development server:
+---
 
-```bash
-npm run dev
-# or
-yarn dev
-# or
-pnpm dev
-# or
-bun dev
-```
+## 🚀 Features
 
-Open [http://localhost:3000](http://localhost:3000) with your browser to see the result.
+- 🔐 Secure authentication using Supabase (Google OAuth)
+- 🧠 AI-powered chat for personalized study guidance
+- 🕒 Automatic chat history tracking per user
+- 📊 Personalized dashboard
+- ⚡ Built with Next.js App Router + Turbopack
+- 🔒 User data isolation with Supabase Row Level Security (RLS)
 
-You can start editing the page by modifying `app/page.tsx`. The page auto-updates as you edit the file.
+---
 
-This project uses [`next/font`](https://nextjs.org/docs/app/building-your-application/optimizing/fonts) to automatically optimize and load [Geist](https://vercel.com/font), a new font family for Vercel.
+## 🛠️ Tech Stack
 
-## Learn More
+**Frontend**
+- Next.js (App Router)
+- TypeScript
+- React
+- Tailwind CSS (if used)
 
-To learn more about Next.js, take a look at the following resources:
+**Backend / Services**
+- Supabase (Auth + Database)
+- API Routes (`/app/api/chat`)
 
-- [Next.js Documentation](https://nextjs.org/docs) - learn about Next.js features and API.
-- [Learn Next.js](https://nextjs.org/learn) - an interactive Next.js tutorial.
+---
 
-You can check out [the Next.js GitHub repository](https://github.com/vercel/next.js) - your feedback and contributions are welcome!
+## 📂 Project Structure
 
-## Deploy on Vercel
+```txt
+app/
+ ├── login/           # Login page
+ ├── dashboard/       # Protected dashboard
+ ├── api/chat/        # AI chat API
+ ├── layout.tsx       # Root layout with AuthProvider
+ └── page.tsx         # Landing page
 
-The easiest way to deploy your Next.js app is to use the [Vercel Platform](https://vercel.com/new?utm_medium=default-template&filter=next.js&utm_source=create-next-app&utm_campaign=create-next-app-readme) from the creators of Next.js.
+components/
+ ├── AuthProvider.tsx
+ ├── Protected.tsx
+ └── ChatHistory.tsx
 
-Check out our [Next.js deployment documentation](https://nextjs.org/docs/app/building-your-application/deploying) for more details.
+hooks/
+ └── useChatHistory.ts
+
+lib/
+ └── supabase.ts
